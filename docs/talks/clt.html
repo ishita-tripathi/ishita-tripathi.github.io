@@ -153,7 +153,7 @@
 <p><strong>Ideal scenario:</strong> We collect income data from all (say) 100 million college graduates in the United States. Suppose their average annual salary is <span class="math inline">\(\mu\)</span> = $70,000.</p>
 </div>
 <div class="fragment">
-<div id="8d05785b" class="cell" data-execution_count="1">
+<div id="8e881ed8" class="cell" data-execution_count="1">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -167,7 +167,7 @@
 <section id="a-more-feasible-scenario" class="slide level2">
 <h2>A more feasible scenario</h2>
 <div class="fragment">
-<p><strong>In practice:</strong> Collecting data from every graduate is not feasible. Instead, we draw a random sample of just 100 graduates and calculate its mean salary, <span class="math inline">\(\bar{X}\)</span>. This sample mean will generally differ from the population mean, <span class="math inline">\(\mu\)</span>.</p>
+<p><strong>In practice:</strong> We draw a random sample of just 100 graduates and calculate its mean salary, <span class="math inline">\(\bar{X}\)</span>. This sample mean will generally differ from the population mean, <span class="math inline">\(\mu\)</span>.</p>
 </div>
 <div class="fragment">
 <ul>
@@ -175,12 +175,7 @@
 </ul>
 </div>
 <div class="fragment">
-<ul>
-<li>Something remarkable happens: Even though the original population is <em>skewed</em>, the 10,000 sample means form an <em>approximately Normal, bell-shaped distribution</em> centered around the true population mean of 70,000.</li>
-</ul>
-</div>
-<div class="fragment">
-<div id="fedd45cf" class="cell" data-execution_count="2">
+<div id="852c45ad" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure>
@@ -189,6 +184,11 @@
 </div>
 </div>
 </div>
+</div>
+<div class="fragment">
+<ul>
+<li>Even though the original population is <em>skewed</em>, the 10,000 sample means form an <em>approximately Normal distribution</em> centered around the true population mean of 70,000.</li>
+</ul>
 </div>
 </section>
 <section id="the-theorem" class="slide level2 center">
@@ -217,13 +217,13 @@
 </div>
 <div class="fragment">
 <ul>
-<li>The resulting sampling distribution will be approximately Normal, centered at the population mean <span class="math inline">\(\mu\)</span>, with standard deviation equal to the <strong>standard error</strong>: <span class="math inline">\(SE = \frac{\sigma}{\sqrt{n}}\)</span>.</li>
+<li>Find out the distribution of the sample means and compare it to the Normal distribution predicted by the CLT.</li>
 </ul>
-</div>
-<div class="fragment">
-<ul>
-<li>This can happen even when the individual observations in the population are not Normally distributed.</li>
-</ul>
+<!-- The resulting sampling distribution will be approximately Normal, centered at the population mean $\mu$, with standard deviation equal to the **standard error**: $SE = \frac{\sigma}{\sqrt{n}}$. -->
+<!-- 
+. . .
+
+- This can happen even when the individual observations in the population are not Normally distributed. -->
 <!-- ## What we will do
 
 1. Define a skewed distribution (a loaded die) and compute its true mean and standard deviation.
@@ -380,7 +380,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoic25zLmhpc3RwbG90KHMsIGJp
 </div>
 </div>
 <div class="fragment">
-<p>The distribution of sample means is approximately symmetric and bell-shaped, centered near 4.2 — even though the outcomes of the loaded die are skewed. This is the CLT in action.</p>
+<p>The distribution of sample means is approximately symmetric and bell-shaped, centered near 4.2 — even though the outcomes of the loaded die are skewed.</p>
 </div>
 </section>
 <section id="python-code-6" class="slide level2">
@@ -428,15 +428,15 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiaW1wb3J0IG51bXB5IGFzIG5w
 </div>
 <div class="fragment">
 <ul>
-<li><strong>The center stays the same:</strong> The sample means are centered around the population mean, <span class="math inline">\(\mu = 4.2\)</span>. With samples of <span class="math inline">\(n = 100\)</span>, the standard error is approximately <strong>0.166</strong>.</li>
+<li><strong>The center stays the same:</strong> The sample means are centered around the population mean, <span class="math inline">\(\mu =\)</span> <strong>4.2</strong>. With samples of <span class="math inline">\(n =\)</span> <strong>100</strong>, the standard error is approximately <strong>0.166</strong>.</li>
 </ul>
 </div>
 <div class="fragment">
-<ul>
-<li><strong>Larger samples give more precise estimates:</strong> As the sample size increases, the standard error decreases, so sample means cluster more tightly around the true population mean of <strong>4.2</strong>.</li>
-</ul>
-</div>
-<div class="fragment">
+<!-- . . .
+
+- **Larger samples give more precise estimates:** As the sample size increases, the standard error decreases, so sample means cluster more tightly around the true population mean of **4.2**.
+
+. . . -->
 <ul>
 <li><strong>Why this matters:</strong> When the conditions for the CLT are satisfied, we can use the Normal approximation to carry out inference about a population mean — including constructing confidence intervals and conducting hypothesis tests — even when the underlying population is not Normally distributed.</li>
 </ul>
@@ -446,7 +446,7 @@ eyJhdHRyIjp7ImVkaXQiOnRydWUsImV2YWwiOnRydWV9LCJjb2RlIjoiaW1wb3J0IG51bXB5IGFzIG5w
 <h2>Try it yourself</h2>
 <ul>
 <li><strong>Change the population:</strong> Change the probabilities in <code>w</code>. Remember that the probabilities must add up to 1. What happens to the distribution of the sample means?</li>
-<li><strong>Try a smaller samples:</strong> Change the sample size from 100 to 5 or 10 in the simulationand and in the standard-error calculation. How does the shape of the sampling distribution change?</li>
+<li><strong>Try a smaller samples:</strong> Change the sample size from 100 to 5 or 10 in the simulation and and in the standard-error calculation. How does the shape of the sampling distribution change?</li>
 <li><strong>Try a larger sample:</strong> Increase the sample size to 1000 in the simulation and in the standard-error calculation. Compare the spread with the original simulation. Does it become about half as large?</li>
 <li>Try each of these in the code in the next slide and see how the results change.</li>
 </ul>
