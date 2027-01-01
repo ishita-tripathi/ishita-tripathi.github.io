@@ -1,0 +1,275 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Slides",
+    "section": "",
+    "text": "My slides and notes.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nTitle\n\n\n\nAuthor\n\n\n\n\n\n\n\n\nCentral Limit Theorem: A Simulation\n\n\n \n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "talks/clt.html#interactive-plot-slide",
+    "href": "talks/clt.html#interactive-plot-slide",
+    "title": "Live Python Plotting in Slides",
+    "section": "Interactive Plot Slide",
+    "text": "Interactive Plot Slide\nEdit the frequency below and click Run Code:"
+  },
+  {
+    "objectID": "talks/clt.html#the-idea",
+    "href": "talks/clt.html#the-idea",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "The idea",
+    "text": "The idea\n\nWe take any distribution.\nDraw a sample of size n.\nCompute its mean, and repeat many times.\nThe sample means will be roughly normal, centered on the true mean, with spread equal to the standard error (\\(SE = \\frac{\\sigma}{\\sqrt{n}}\\)).\nThis holds even though the original data are not normal."
+  },
+  {
+    "objectID": "talks/clt.html#what-we-will-do",
+    "href": "talks/clt.html#what-we-will-do",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "What we will do",
+    "text": "What we will do\n\nDefine a skewed distribution (a loaded die) and compute its true mean and standard deviation.\nDraw one sample of 100 rolls and plot it.\nRepeat the sampling 10,000 times and record each sample mean.\nPlot the 10,000 sample means.\nOverlay the normal curve the CLT predicts.\n\n\n\n\n\n\n\nNote\n\n\nCode on these slides is live. Edit it and click Run Code. Run the cells in order, since later cells use earlier results."
+  },
+  {
+    "objectID": "talks/clt.html#imports",
+    "href": "talks/clt.html#imports",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Imports",
+    "text": "Imports\n\n\n\n\n\n\n\n\n\n\n\n\nNote\n\n\nCode on these slides is live. Edit it and click Run Code. Run the cells in order, since later cells use earlier results."
+  },
+  {
+    "objectID": "talks/clt.html#the-population-a-loaded-die",
+    "href": "talks/clt.html#the-population-a-loaded-die",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "The population: a loaded die",
+    "text": "The population: a loaded die\nHigher faces are more likely, so the distribution is not symmetric and not normal.\n\n\n\nFace\n1\n2\n3\n4\n5\n6\n\n\n\n\nProbability\n0.1\n0.1\n0.1\n0.2\n0.2\n0.3"
+  },
+  {
+    "objectID": "talks/clt.html#true-mean-and-standard-deviation",
+    "href": "talks/clt.html#true-mean-and-standard-deviation",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "True mean and standard deviation",
+    "text": "True mean and standard deviation\n\nMean: \\(\\mu = \\sum x \\, P(x)\\)\nStandard deviation: \\(\\sigma = \\sqrt{\\sum (x-\\mu)^2 \\, P(x)}\\)"
+  },
+  {
+    "objectID": "talks/clt.html#one-sample-of-100-rolls",
+    "href": "talks/clt.html#one-sample-of-100-rolls",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "One sample of 100 rolls",
+    "text": "One sample of 100 rolls\nRoll the loaded die 100 times and plot how often each face comes up."
+  },
+  {
+    "objectID": "talks/clt.html#repeat-10000-times",
+    "href": "talks/clt.html#repeat-10000-times",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Repeat 10,000 times",
+    "text": "Repeat 10,000 times\nThe key step: draw a sample of 100 rolls, compute its mean, and repeat 10,000 times."
+  },
+  {
+    "objectID": "talks/clt.html#distribution-of-the-sample-means",
+    "href": "talks/clt.html#distribution-of-the-sample-means",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Distribution of the sample means",
+    "text": "Distribution of the sample means\n\n\n\n\n\n\nA symmetric bell curve centered near 4.2, even though the die is skewed. This is the Central Limit Theorem at work."
+  },
+  {
+    "objectID": "talks/clt.html#the-standard-error",
+    "href": "talks/clt.html#the-standard-error",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "The standard error",
+    "text": "The standard error\nThe standard deviation of the sample mean is\n\\[SE = \\frac{\\sigma}{\\sqrt{n}}, \\qquad n = 100\\]"
+  },
+  {
+    "objectID": "talks/clt.html#simulation-vs.-clt-prediction",
+    "href": "talks/clt.html#simulation-vs.-clt-prediction",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Simulation vs. CLT prediction",
+    "text": "Simulation vs. CLT prediction\nThe CLT predicts the sample means are normal with mean \\(\\mu\\) and standard deviation \\(SE\\).\ndensity=True rescales the histogram to area 1, so it is on the same scale as the normal density curve."
+  },
+  {
+    "objectID": "talks/clt.html#conclusion",
+    "href": "talks/clt.html#conclusion",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Conclusion",
+    "text": "Conclusion\nWhat did the simulation show us?\n\n\nThe shape changes: Although the loaded die produces a skewed population distribution, the distribution of the sample means is approximately Normal when the sample size is sufficiently large.\n\n\n\n\nThe center stays the same: The sample means are centered around the population mean, \\(\\mu = 4.2\\). With samples of \\(n = 100\\), the standard error is approximately 0.166.\n\n\n\n\nLarger samples give more precise estimates: As the sample size increases, the standard error decreases, so sample means cluster more tightly around the true population mean of 4.2.\n\n\n\n\nWhy this matters: When the conditions for the CLT are satisfied, we can use the Normal approximation to carry out inference about a population mean — including constructing confidence intervals and conducting hypothesis tests — even when the underlying population is not Normally distributed."
+  },
+  {
+    "objectID": "talks/clt.html#try-it-yourself",
+    "href": "talks/clt.html#try-it-yourself",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Try it yourself",
+    "text": "Try it yourself\n\nChange the population: Change the probabilities in w. Remember that the probabilities must add up to 1. What happens to the distribution of the sample means?\nTry a smaller samples: Change the sample size from 100 to 5 or 10 in the simulationand and in the standard-error calculation. How does the shape of the sampling distribution change?\nTry a larger sample: Increase the sample size to 1000 in the simulation and in the standard-error calculation. Compare the spread with the original simulation. Does it become about half as large?\nTry each of these in the code in the next slide and see how the results change."
+  },
+  {
+    "objectID": "talks/clt.html#the-theorem",
+    "href": "talks/clt.html#the-theorem",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "The Theorem",
+    "text": "The Theorem\nThe Central Limit Theorem (CLT) tells us that, for sufficiently large random samples, the distribution of sample means is approximately Normal - even when the population distribution itself is skewed or otherwise non-Normal.\n\nToday, we will use a simulation in Python to see the CLT in action."
+  },
+  {
+    "objectID": "talks/clt.html#the-population-real-world-income-is-skewed",
+    "href": "talks/clt.html#the-population-real-world-income-is-skewed",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "1. The Population: Real-World Income Is Skewed",
+    "text": "1. The Population: Real-World Income Is Skewed\n\n\nAll 100M US college graduates form the population.\n\nShape: Wildly right-skewed, not Normal.\nRight tail: Few very high earners.\nTrue mean: Fixed \\(\\mu = \\$70,000\\) (unknown)."
+  },
+  {
+    "objectID": "talks/clt.html#research-problem",
+    "href": "talks/clt.html#research-problem",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Research Problem",
+    "text": "Research Problem\nWhat is the average salary of an Americal college graduate?\n\nIdeal scenario: We have data on all 100 million (say) US college graduates. Say the avrage comes out to \\(\\mu = \\$70,000\\).\n\n\nIn reality: We only have a randomly drawn sample of 100 graduates. The sample mean \\(\\bar{X}\\) is likely to be different from the true mean \\(\\mu\\).\n\n\nNow, image that 9999 other researchers also draw random samples of 100 graduates and compute their sample means. Each researcher gets a different \\(\\bar{X}\\).\n\n\n\n\n\n\n\n\nImportant\n\n\nThe Central Limit Theorem says that if we plot all 10,000 sample means, they will form a bell curve centered on the true mean \\(\\mu = \\$70,000\\)."
+  },
+  {
+    "objectID": "talks/clt.html#problem",
+    "href": "talks/clt.html#problem",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Problem",
+    "text": "Problem\nQuestion: What is the average annual salary of an American college graduate?\n\nIdeal scenario: We collect income data from all (say) 100 million college graduates in the United States. Suppose their average annual salary is \\(\\mu\\) = $70,000."
+  },
+  {
+    "objectID": "talks/clt.html#a-more-feasible-scenario",
+    "href": "talks/clt.html#a-more-feasible-scenario",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "A more feasible scenario",
+    "text": "A more feasible scenario\n\nIn practice: Collecting data from every graduate is not feasible. Instead, we draw a random sample of just 100 graduates and calculate its mean salary, \\(\\bar{X}\\). This sample mean will generally differ from the population mean, \\(\\mu\\).\n\n\n\nImagine that 9,999 other researchers each draw their own random sample of 100 graduates and calculate the sample mean. Because the samples differ, the resulting sample means, \\(\\bar{X}\\), will also differ.\n\n\n\n\nSomething remarkable happens: Even though the original population is skewed, the 10,000 sample means form an approximately Normal, bell-shaped distribution centered around the true population mean of 70,000."
+  },
+  {
+    "objectID": "talks/clt.html#the-plan",
+    "href": "talks/clt.html#the-plan",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "The Plan",
+    "text": "The Plan\n\n\nStart with a population that can follow any distribution - not necessarily a Normal one.\n\n\n\n\nRandomly draw a sample of size \\(n\\).\n\n\n\n\nCalculate the sample mean and repeat the process many times.\n\n\n\n\nThe resulting sampling distribution will be approximately Normal, centered at the population mean \\(\\mu\\), with standard deviation equal to the standard error: \\(SE = \\frac{\\sigma}{\\sqrt{n}}\\).\n\n\n\n\nThis can happen even when the individual observations in the population are not Normally distributed."
+  },
+  {
+    "objectID": "talks/clt.html#the-population",
+    "href": "talks/clt.html#the-population",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "The population",
+    "text": "The population\n\nWe consider a loaded die.\nHigher faces are more likely, so the distribution is not symmetric and not normal.\n\n\n\n\nFace\n1\n2\n3\n4\n5\n6\n\n\n\n\nProbability\n0.1\n0.1\n0.1\n0.2\n0.2\n0.3"
+  },
+  {
+    "objectID": "talks/clt.html#python-codes",
+    "href": "talks/clt.html#python-codes",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Codes",
+    "text": "Python Codes\n\n\n\n\n\n\nNote\n\n\nCode on these slides is live. Edit it and click Run Code. Run the cells in order, since later cells use earlier results.\n\n\n\n\nImports"
+  },
+  {
+    "objectID": "talks/clt.html#python-codes-1",
+    "href": "talks/clt.html#python-codes-1",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Codes",
+    "text": "Python Codes\nThe population\n\n\nWe consider a loaded die.\n\n\n\n\nHigher faces are more likely, so the distribution is not symmetric and not normal.\n\n\n\n\n\n\nFace\n1\n2\n3\n4\n5\n6\n\n\n\n\nProbability\n0.1\n0.1\n0.1\n0.2\n0.2\n0.3"
+  },
+  {
+    "objectID": "talks/clt.html#python-codes-2",
+    "href": "talks/clt.html#python-codes-2",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Codes",
+    "text": "Python Codes\nTrue mean and standard deviation\n\n\nMean: \\(\\mu = \\sum x \\, P(x)\\)\nStandard deviation: \\(\\sigma = \\sqrt{\\sum (x-\\mu)^2 \\, P(x)}\\)"
+  },
+  {
+    "objectID": "talks/clt.html#python-codes-3",
+    "href": "talks/clt.html#python-codes-3",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Codes",
+    "text": "Python Codes\nOne sample of \\(100\\) rolls\n\nRoll the loaded die \\(100\\) times and plot how often each face comes up."
+  },
+  {
+    "objectID": "talks/clt.html#python-codes-4",
+    "href": "talks/clt.html#python-codes-4",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Codes",
+    "text": "Python Codes\nSimulation\n\nWe draw a sample of \\(100\\) rolls, compute its mean, and repeat the process \\(10,000\\) times."
+  },
+  {
+    "objectID": "talks/clt.html#python-codes-5",
+    "href": "talks/clt.html#python-codes-5",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Codes",
+    "text": "Python Codes\nDistribution of the sample means\n\n\n\n\n\n\n\n\n\nA symmetric bell curve centered near 4.2, even though the die is skewed. This is the Central Limit Theorem at work."
+  },
+  {
+    "objectID": "talks/clt.html#python-codes-6",
+    "href": "talks/clt.html#python-codes-6",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Codes",
+    "text": "Python Codes\nThe standard error\n\nThe standard deviation of the sample mean is\n\\[SE = \\frac{\\sigma}{\\sqrt{n}}, \\qquad n = 100\\]"
+  },
+  {
+    "objectID": "talks/clt.html#python-codes-7",
+    "href": "talks/clt.html#python-codes-7",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Codes",
+    "text": "Python Codes\nNormal bell curve predicted by the CLT\n\nThe CLT predicts the sample means are normal with mean \\(\\mu\\) and standard deviation \\(SE\\)."
+  },
+  {
+    "objectID": "talks/clt.html#python-code",
+    "href": "talks/clt.html#python-code",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Code",
+    "text": "Python Code\n\n\n\n\n\n\nNote\n\n\nThe code on these slides is interactive. You can edit a cell and click Run Code to execute it. Run the cells in order, because some later cells use results created in earlier cells.\n\n\n\n\nImports"
+  },
+  {
+    "objectID": "talks/clt.html#python-code-1",
+    "href": "talks/clt.html#python-code-1",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Code",
+    "text": "Python Code\nThe population\n\n\nOur population is the outcome of a loaded die.\n\n\n\n\nHigher-numbered faces are more likely to occur. The resulting population distribution is not symmetric and is not Normally distributed.\n\n\n\n\n\n\nFace\n1\n2\n3\n4\n5\n6\n\n\n\n\nProbability\n0.1\n0.1\n0.1\n0.2\n0.2\n0.3"
+  },
+  {
+    "objectID": "talks/clt.html#python-code-2",
+    "href": "talks/clt.html#python-code-2",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Code",
+    "text": "Python Code\nTrue mean and standard deviation\n\n\nMean: \\(\\mu = \\sum x \\, P(x)\\)\nStandard deviation: \\(\\sigma = \\sqrt{\\sum (x-\\mu)^2 \\, P(x)}\\)"
+  },
+  {
+    "objectID": "talks/clt.html#python-code-3",
+    "href": "talks/clt.html#python-code-3",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Code",
+    "text": "Python Code\nOne sample of 100 rolls\n\nRoll the loaded die 100 times and plot the frequency of each outcome."
+  },
+  {
+    "objectID": "talks/clt.html#python-code-4",
+    "href": "talks/clt.html#python-code-4",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Code",
+    "text": "Python Code\nSimulation\n\nWe repeatedly draw samples of 100 rolls, calculate the mean of each sample, and do this 10,000 times. We store the 10,000 sample means for analysis."
+  },
+  {
+    "objectID": "talks/clt.html#python-code-5",
+    "href": "talks/clt.html#python-code-5",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Code",
+    "text": "Python Code\nDistribution of the sample means\n\n\n\n\n\n\n\n\n\nThe distribution of sample means is approximately symmetric and bell-shaped, centered near 4.2 — even though the outcomes of the loaded die are skewed. This is the CLT in action."
+  },
+  {
+    "objectID": "talks/clt.html#python-code-6",
+    "href": "talks/clt.html#python-code-6",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Code",
+    "text": "Python Code\nThe standard error\n\nThe standard deviation of the sampling distribution of the sample mean is called the standard error:\n\\[SE = \\frac{\\sigma}{\\sqrt{n}}, \\qquad n = 100\\]"
+  },
+  {
+    "objectID": "talks/clt.html#python-code-7",
+    "href": "talks/clt.html#python-code-7",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python Code",
+    "text": "Python Code\nNormal bell curve predicted by the CLT\n\nAccording to the CLT, the distribution of the sample mean is approximately Normal, with mean \\(\\mu\\) and standard deviation \\(SE\\)."
+  },
+  {
+    "objectID": "talks/clt.html#change-them-here",
+    "href": "talks/clt.html#change-them-here",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Change them here",
+    "text": "Change them here"
+  },
+  {
+    "objectID": "talks/clt.html#python-code---all-together",
+    "href": "talks/clt.html#python-code---all-together",
+    "title": "Central Limit Theorem: A Simulation",
+    "section": "Python code - all together",
+    "text": "Python code - all together"
+  }
+]
